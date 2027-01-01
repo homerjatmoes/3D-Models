@@ -1,0 +1,267 @@
+{
+  "plug_vertices": 9634,
+  "plug_max_move_mm": 1.080736942331381e-06,
+  "plug_median_move_mm": 5.142865083528435e-07,
+  "assembled_nose_body_overlap_mm3": 0.027047839473998844,
+  "original_nose_body_overlap_mm3": 0.02704802288728605,
+  "inserts": [
+    {
+      "name": "LeftNostril",
+      "intersection_mm3": 0.0,
+      "min_clearance_mm": 0.07685827148707482,
+      "median_clearance_mm": 0.07786394245877304
+    },
+    {
+      "name": "RightNostril",
+      "intersection_mm3": 0.0,
+      "min_clearance_mm": 0.0768586114909312,
+      "median_clearance_mm": 0.07786420111290851
+    }
+  ],
+  "object_gaps_mm": {
+    "Antlers-Nose": 107.65287275342004,
+    "Antlers-EyesNostrils": 121.63710816370741,
+    "Antlers-Body": 150.4573821696629,
+    "Nose-EyesNostrils": 169.8815603816267,
+    "Nose-Body": 115.62961982152956,
+    "EyesNostrils-Body": 107.0009181598239
+  },
+  "group_centers": {
+    "Antlers": [
+      59.88887100884375,
+      61.99999987041175
+    ],
+    "Nose": [
+      200.0000002318169,
+      62.0000002384659
+    ],
+    "EyesNostrils": [
+      60.0056278695929,
+      199.67378301012968
+    ],
+    "Body": [
+      200.0,
+      200.0
+    ]
+  },
+  "on_bed": true,
+  "plate_count": 1,
+  "plate_object_ids": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "object_names_in_id_order": [
+    "Antlers",
+    "Nose",
+    "EyesNostrils",
+    "Body"
+  ],
+  "extruders": {
+    "Antlers": "4",
+    "Nose": "3",
+    "EyesNostrils": "2",
+    "Body": "1"
+  },
+  "brims": {
+    "Antlers": [
+      "outer_only",
+      "5"
+    ],
+    "Nose": [
+      "outer_only",
+      "5"
+    ],
+    "EyesNostrils": [
+      "outer_only",
+      "5"
+    ],
+    "Body": [
+      null,
+      null
+    ]
+  },
+  "filament_colour": [
+    "#6F513D",
+    "#000000",
+    "#AB7449",
+    "#D3B7A7"
+  ],
+  "print_sequence": "by object",
+  "enable_prime_tower": "0",
+  "enable_support": "1",
+  "printer_settings_id": "Creality SPARKX i7 0.4 nozzle",
+  "print_settings_id": "0.16mm Optimal @Creality SPARKX i7 0.4 nozzle",
+  "filament_settings_id": [
+    "Generic PLA @SPARKX i7-all",
+    "Generic PLA @SPARKX i7-all",
+    "Generic PLA @SPARKX i7-all",
+    "Generic PLA @SPARKX i7-all"
+  ],
+  "different_settings_to_system": [
+    "enable_prime_tower;enable_support;print_sequence;print_settings_id;skeleton_infill_density;skin_infill_density;sparse_infill_density;sparse_infill_pattern;support_interface_pattern;support_on_build_plate_only;support_threshold_angle;support_top_z_distance;support_type;tree_support_branch_diameter;tree_support_branch_distance",
+    "filament_colour;filament_settings_id",
+    "filament_colour;filament_settings_id",
+    "filament_colour;filament_settings_id",
+    "filament_colour;filament_settings_id",
+    "printer_settings_id"
+  ],
+  "meshes": [
+    {
+      "name": "LeftHorn",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 1103.4678948138203,
+      "zmin": -1.9577800003389711e-07,
+      "zmax": 20.3521544070022,
+      "xy_min": [
+        36.6408040549804,
+        57.290496397203796
+      ],
+      "xy_max": [
+        51.359196616678595,
+        66.7095038800826
+      ],
+      "height": 20.3521546027802
+    },
+    {
+      "name": "RightHorn",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 1174.6887804244445,
+      "zmin": -2.4319929892158143e-07,
+      "zmax": 20.908858243860102,
+      "xy_min": [
+        68.86306243354909,
+        56.9295418842715
+      ],
+      "xy_max": [
+        83.1369379627071,
+        67.070457856552
+      ],
+      "height": 20.9088584870594
+    },
+    {
+      "name": "Nose",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 1326.984554988804,
+      "zmin": -6.789000206453011e-08,
+      "zmax": 13.05135183457531,
+      "xy_min": [
+        190.78981071612714,
+        55.89262129846137
+      ],
+      "xy_max": [
+        209.21018974750666,
+        68.10737917847044
+      ],
+      "height": 13.051351902465314
+    },
+    {
+      "name": "LeftEye",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 43.68209806321054,
+      "zmin": -1.5403200004371342e-07,
+      "zmax": 3.3463682472696004,
+      "xy_min": [
+        48.8681728990097,
+        188.7112131151491
+      ],
+      "xy_max": [
+        53.1318269704691,
+        193.2887873868521
+      ],
+      "height": 3.3463684013016004
+    },
+    {
+      "name": "RightEye",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 44.103763686557706,
+      "zmin": -5.61423300071695e-07,
+      "zmax": 3.3529769188058003,
+      "xy_min": [
+        66.85691763814471,
+        188.7075660202594
+      ],
+      "xy_max": [
+        71.1430828401761,
+        193.2924339671419
+      ],
+      "height": 3.3529774802291
+    },
+    {
+      "name": "LeftNostril",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 11.421878588428028,
+      "zmin": 0.0,
+      "zmax": 2.1,
+      "xy_min": [
+        49.76,
+        207.36
+      ],
+      "xy_max": [
+        52.24,
+        210.64
+      ],
+      "height": 2.1
+    },
+    {
+      "name": "RightNostril",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 11.421878588428028,
+      "zmin": 0.0,
+      "zmax": 2.1,
+      "xy_min": [
+        67.76,
+        207.36
+      ],
+      "xy_max": [
+        70.24,
+        210.64
+      ],
+      "height": 2.1
+    },
+    {
+      "name": "Body",
+      "watertight": true,
+      "winding": true,
+      "manifold": true,
+      "volume": 22580.741998936715,
+      "zmin": -2.9999999995311555e-07,
+      "zmax": 45.4939997,
+      "xy_min": [
+        178.144001,
+        183.736999
+      ],
+      "xy_max": [
+        221.855999,
+        216.263001
+      ],
+      "height": 45.494
+    }
+  ],
+  "all_watertight": true,
+  "all_z0": true,
+  "heights_before_body_mm": {
+    "LeftHorn": 20.3521546027802,
+    "RightHorn": 20.9088584870594,
+    "Nose": 13.051351902465314,
+    "LeftEye": 3.3463684013016004,
+    "RightEye": 3.3529774802291,
+    "LeftNostril": 2.1,
+    "RightNostril": 2.1
+  }
+}

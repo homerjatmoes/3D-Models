@@ -1,0 +1,60 @@
+{
+  "placements": {
+    "LeftHorn": [
+      43.54409932862601,
+      61.27926241660452,
+      9.989414188843142
+    ],
+    "RightHorn": [
+      76.46590043082112,
+      61.55210715181329,
+      10.25053591883845
+    ],
+    "Nose": [
+      200.14773136184266,
+      62.347295375104466,
+      6.643583959158551
+    ],
+    "LeftEye": [
+      51.080443414642254,
+      191.1474301917425,
+      1.6625465746891275
+    ],
+    "RightEye": [
+      68.93697427270843,
+      191.150175748092,
+      1.6529004858425227
+    ],
+    "LeftNostril": [
+      51.0,
+      209.0,
+      -0.0
+    ],
+    "RightNostril": [
+      69.0,
+      209.0,
+      -0.0
+    ],
+    "Body": [
+      200.0,
+      200.0,
+      22.7469997
+    ]
+  },
+  "different_settings_to_system": [
+    "enable_prime_tower;enable_support;print_sequence;print_settings_id;skeleton_infill_density;skin_infill_density;sparse_infill_density;sparse_infill_pattern;support_interface_pattern;support_on_build_plate_only;support_threshold_angle;support_top_z_distance;support_type;tree_support_branch_diameter;tree_support_branch_distance",
+    "filament_colour;filament_settings_id",
+    "filament_colour;filament_settings_id",
+    "filament_colour;filament_settings_id",
+    "filament_colour;filament_settings_id",
+    "printer_settings_id"
+  ],
+  "print_sequence": "by object",
+  "filament_colour": [
+    "#6F513D",
+    "#000000",
+    "#AB7449",
+    "#D3B7A7"
+  ],
+  "start_gcode_prefix": "M140 S0\nM104 S0 \nSTART_PRINT EXTRUDER_TE"
+}
